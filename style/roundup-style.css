@@ -1,0 +1,61 @@
+#background-img {
+    visibility: visible;
+    z-index: 0;
+    min-height: 100%;
+    min-width: 1024px;
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+#mobile-background-img {
+    visibility: hidden;
+    z-index: 0;
+    min-height: 100%;
+    min-width: screen;
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+#roundup-wrapper {
+    background-color: rgba(229, 223, 223, 0.11);
+    backdrop-filter: blur(5px);
+    border-radius: 80px;
+    border: 3px solid black;
+    align-self: center;
+    justify-self: center;
+    padding: 30px;
+    position: absolute;
+    top: 100px;
+    max-width: 90%;
+}
+
+.icon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width:750px) {
+    #background-img {
+        visibility: hidden;
+    }
+
+    #mobile-background-img {
+        visibility: visible;
+    }
+
+    #roundup-wrapper {
+        top: 50px;
+        max-width: 80%;
+    }
+
+    .icon-grid {
+        display: flex;
+        flex-direction: column;
+    }
+}
