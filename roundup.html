@@ -10,25 +10,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="/style/roundup-style.css" rel="stylesheet">
     <!-- fonts TODO probably get others -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
-        rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Molengo&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/frutiger" rel="stylesheet">
 </head>
 
 <body id="roundup-body">
+    <div id="top"></div>
     <img id="background-img" src="imgs/beautiful-bubble.jpg">
     <img id="mobile-background-img" src="imgs/leaf-cascade.jpg">
+    <div id="navbar">
+        <p><a href="index.html"> Home</a></p>
+        <p><a href="#new-releases"> New Releases</a></p>
+        <p><a href="#albums"> Albums</a></p>
+        <p><a href="#tracks"> Tracks</a></p>
+    </div>
     <div id="roundup-wrapper">
-        <h1>Mart's Music Roundup 2026</h1>
-        <p>A little description of this webpage. Will mostly boil down to Welcome
-            to the page! This is my roundup. See that links for spotify and apple
-            music are included for everything.
-        </p>
+        <div id="header">
+            <h1>Mart's Music Roundup 2026</h1>
+            <p>A little description of this webpage. Will mostly boil down to Welcome
+                to the page! This is my roundup. See that links for spotify and apple
+                music are included for everything.
+            </p>
+        </div>
+
         <!-- notes for design: -->
         <!-- if able to be done cleanly, some info text abt a particular track/album on hover -->
         <!-- make sure this is mobile friendly -- on skinny screens make grid 1 column 
@@ -39,34 +42,133 @@
         <!-- frutiger aero: insanely round border radius and ugly box 
           shadow/border shadows, top menu, frutiger font or TNR, background image 
           from https://frutigeraeroarchive.org/wallpapers, sparkles, -->
+        <div id="main-content">
+            <div id="new-releases">
+                <h2>New Releases</h2>
+                <div class="icon-grid">
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="albums">
+                <h2> Albums</h2>
+                <div class="icon-grid">
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="tracks">
+                <h2>Tracks</h2>
+                <div class="icon-grid">
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                    <div class="icon-wrapper">
+                        <img class="cover-img" src="imgs/p1.png">
+                        <h4>Album/Song Title</h4>
+                        <p>Album/Song Artist</p>
+                        <div class="streaming-wrapper">
+                            <img class="streaming-icon" src="imgs/spotify-icon.png">
+                            <img class="streaming-icon" src="imgs/apple-music-icon.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-        <h3>New Releases</h3>
-        <div class="icon-grid">
-            <div> song icon 1</div>
-            <div> song icon 2</div>
-            <div> song icon 3</div>
-            <div> song icon 4</div>
-            <div> song icon 5</div>
-            <div> song icon 6</div>
         </div>
-        <h3> Albums</h3>
-        <div class="icon-grid">
-            <div> song icon 1</div>
-            <div> song icon 2</div>
-            <div> song icon 3</div>
-            <div> song icon 4</div>
-            <div> song icon 5</div>
-            <div> song icon 6</div>
-        </div>
-        <h3>Tracks</h3>
-        <div class="icon-grid">
-            <div> song icon 1</div>
-            <div> song icon 2</div>
-            <div> song icon 3</div>
-            <div> song icon 4</div>
-            <div> song icon 5</div>
-            <div> song icon 6</div>
-        </div>
+
     </div>
 </body>
 
