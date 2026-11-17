@@ -39,7 +39,7 @@ body {
 
 #navbar {
     position: fixed;
-    top: 160px;
+    top: 150px;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -47,15 +47,9 @@ body {
     justify-content: center;
     justify-self: center;
     text-align: center;
-    width: min(1200px, 80%);
+    width: min(1000px, 80%);
     box-sizing: border-box;
-    /* border-radius: 90px; */
-    height: 50px;
-    /* border: 3px solid black;
-    background: linear-gradient(to bottom,
-            rgb(237, 237, 237, 0.8) 0%,
-            rgb(87, 87, 87, 0.9) 30%,
-            rgba(0, 0, 0, 0.9) 100%); */
+    height: 30px;
     overflow: hidden;
     z-index: 9;
     margin: 0 auto;
@@ -92,15 +86,15 @@ body {
     background-color: rgba(229, 223, 223, 0.11);
     backdrop-filter: blur(5px);
     border-radius: 80px;
-    border: 3px solid black;
+    border: 2px solid rgb(61, 61, 61);
     display: flex;
     flex-direction: column;
     align-self: center;
     justify-self: center;
     position: relative;
-    margin: 80px auto 40px;
-    width: min(1200px, 90%);
-    height: calc(100vh - 160px);
+    margin: 1rem auto 0.6rem;
+    width: min(1200px, 80%);
+    height: calc(100vh - 50px);
     box-sizing: border-box;
     overflow: hidden;
     z-index: 5;
@@ -108,12 +102,13 @@ body {
 
 #header {
     flex: 0 0 auto;
-    border-bottom: 3px solid black;
-    padding: 30px 10px 30px 30px;
+    border-bottom: 2px solid rgb(61, 61, 61);
+    padding: 20px 10px 20px 20px;
     background: linear-gradient(to bottom,
-            rgb(237, 237, 237, 0.8) 0%,
-            rgb(87, 87, 87, 0.9) 30%,
-            rgba(0, 0, 0, 0.9) 100%);
+            rgba(223, 223, 223, 1) 0%,
+            rgba(70, 70, 70, 1) 55%,
+            rgba(70, 70, 70, 1) 55%,
+            rgba(22, 22, 22, 1) 100%);
     text-align: center;
     overflow: hidden;
     border-radius: 80px 80px 0 0;
@@ -156,13 +151,29 @@ body {
 h2 {
     text-align: center;
     font-size: 2em;
-    text-decoration: underline;
+    border: 2px solid rgb(61, 61, 61);
+    padding: 10px 0px 10px 0px;
+    width: 50%;
+    justify-self: center;
+    background: linear-gradient(to bottom,
+            rgba(223, 223, 223, 1) 0%,
+            rgba(70, 70, 70, 1) 55%,
+            rgba(70, 70, 70, 1) 55%,
+            rgba(22, 22, 22, 1) 100%);
 }
 
 .icon-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     text-align: center;
+    border: 2px solid rgb(61, 61, 61);
+    border-radius: 20px;
+    padding: 40px 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+    color: black;
+    width: 80%;
+    justify-self: center;
 }
 
 .icon-wrapper {
@@ -172,9 +183,14 @@ h2 {
     justify-self: center;
 }
 
+.icon-wrapper h4, .icon-wrapper p {
+    margin: 0 auto;
+    padding: 10px 5px;
+}
+
 .cover-img {
     max-width: 80%;
-    max-height: 450px;
+    max-height: 350px;
     width: auto;
     height: auto;
     min-height: 150px;
@@ -191,7 +207,7 @@ h2 {
 .streaming-icon {
     width: 50px;
     height: 50px;
-    padding: 5px 10px 30px 10px;
+    padding: 5px 10px 50px 10px;
 }
 
 @media (max-width:750px) {
@@ -204,30 +220,44 @@ h2 {
     }
 
     #header {
-        height: 300px;
+        height: 200px;
+    }
+
+    #header h1 {
+        font-size: 1.5em;
     }
 
     #navbar {
-        top: 250px;
-        width: 95%;
+        top: 190px;
+        width: 80%;
         font-size: 0.8em;
         justify-self: center;
+        overflow: visible;
+    }
+
+    #navbar ul {
+        gap: 1rem;
+    }
+
+    #navbar li a {
+        font-size: 1em;
     }
 
     #roundup-wrapper {
         margin-top: 50px;
-        width: min(90%, 1200px);
+        width: min(80%, 1000px);
         height: calc(100vh - 90px);
     }
 
     .icon-grid {
         display: flex;
         flex-direction: column;
+        width: 90%;
     }
 
     .cover-img {
         max-width: 80%;
-        max-height: 350px;
+        max-height: 200px;
         width: auto;
         height: auto;
         min-height: 100px;
@@ -237,5 +267,9 @@ h2 {
     .streaming-icon {
         width: 40px;
         height: 40px;
+    }
+
+    h2 {
+        font-size: 1.2em;
     }
 }
